@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML ゲーム</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>キャッチゲーム</h1>
+    <p>左右キーでキャラクターを動かし、落ちてくる星をキャッチしよう！</p>
+    <div class="game-area" id="gameArea">
+      <div class="player" id="player"></div>
+      <div class="score-board">スコア: <span id="score">0</span></div>
+      <div class="game-over" id="gameOver">ゲームオーバー<br /><button id="restart">リスタート</button></div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
